@@ -1,0 +1,7 @@
+3D Engineering Cutaway — demo film "From the well to the tank"
+
+Code: written for this style; scene builders and shading approach adapted from Lemo-Opuscar (lowpoly-island techniques).
+Lemo-Opuscar library code (core/render, core/audio/sfx.py, three.js setup): MIT License, (c) Lemomo — https://github.com/lemomo-ai/lemo-opuscar
+three.js: MIT License, (c) three.js authors
+Fonts: Lilita One, Fredoka — SIL Open Font License 1.1 (served from the library's core/fonts)
+Sound: all synthesized in code (core/audio/sfx.py and demo/mix.py); no samples.

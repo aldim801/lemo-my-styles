@@ -1,0 +1,12 @@
+{
+  "slug": "engineering-cutaway",
+  "en": "3D Engineering Cutaway",
+  "cn": "3D 工程剖面",
+  "based_on": "lowpoly-island",
+  "borrows": ["hardcore-info", "teardown"],
+  "size": "1080x1920",
+  "library_version": "439b98a",
+  "created": "2026-12-04",
+  "line": "A real system built as a clean toy-like 3D model in one sunny place, cut open to the camera, its inside working on the words that name it.",
+  "line_cn": "一个真实系统做成干净的玩具感 3D 模型，在阳光下的一个地点被剖开，内部随旁白的词语运转。"
+}
